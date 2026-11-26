@@ -3635,10 +3635,7 @@ h1 {
     letter-spacing: 0.1em;
     text-transform: uppercase;
     font-size: 0.85rem;
-    transition:
-        background 0.2s ease,
-        border-color 0.2s ease,
-        color 0.2s ease;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .tab-button:hover {
@@ -3839,9 +3836,7 @@ h1 {
     border: 1px solid rgba(255, 255, 255, 0.07);
     border-radius: var(--radius-sm);
     background: rgba(255, 255, 255, 0.025);
-    transition:
-        border-color 0.2s ease,
-        background 0.2s ease;
+    transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .bonus-grid li:hover {
@@ -3877,26 +3872,21 @@ h1 {
     .content-wrapper {
         padding-top: 0;
     }
-
     .hero-section {
         padding-top: 120px;
     }
-
     .mobile-toggle,
     .language-selector {
         top: 14px;
     }
-
     .mobile-toggle {
         left: 14px;
         width: 46px;
         height: 46px;
     }
-
     .language-selector {
         right: 14px;
     }
-
     body::before {
         content: "";
         position: fixed;
@@ -3911,7 +3901,6 @@ h1 {
         mask-image: linear-gradient(180deg, #000 75%, transparent);
         pointer-events: none;
     }
-
     .presentation-section {
         scroll-margin-top: 84px;
     }
@@ -3922,24 +3911,18 @@ h1 {
         text-align: center;
         padding: 110px 0 110px;
     }
-
     .hero-bg {
-        background:
-            linear-gradient(180deg, rgba(5, 5, 5, 0.55) 0%, rgba(5, 5, 5, 0.8) 55%, #050505 100%),
-            url("assets/hero-bg.webp") 32% center / cover no-repeat;
+        background: linear-gradient(180deg, rgba(5, 5, 5, 0.55) 0%, rgba(5, 5, 5, 0.8) 55%, #050505 100%), url("assets/hero-bg.webp") 32% center / cover no-repeat;
     }
-
     .hero-content > * {
         margin-left: auto;
         margin-right: auto;
     }
-
     .hero-actions {
         flex-direction: column;
         align-items: stretch;
         max-width: 340px;
     }
-
     .hero-stats {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -3947,35 +3930,28 @@ h1 {
         max-width: 340px;
         text-align: center;
     }
-
     .hero-stats li {
         align-items: center;
     }
-
     .character-card {
         padding: 22px 20px;
         gap: 14px;
     }
-
     .char-image {
         flex-basis: auto;
         width: 160px;
         margin: 0 auto;
     }
-
     .char-info,
     .char-info h3 {
         text-align: left;
     }
-
     .specialization {
         justify-content: flex-start;
     }
-
     .final-cta .hero-actions {
         max-width: none;
     }
-
     .site-footer {
         flex-direction: column;
         align-items: flex-start;
@@ -3987,22 +3963,18 @@ h1 {
     .bio-table {
         min-width: 0;
     }
-
     .bio-table th,
     .bio-table td {
         padding: 10px 8px;
         font-size: 0.86rem;
     }
-
     .bio-table th {
         font-size: 0.7rem;
         letter-spacing: 0.06em;
     }
-
     .bonus-grid {
         grid-template-columns: 1fr;
     }
-
     .locations-tabs {
         gap: 10px;
     }
@@ -4030,45 +4002,35 @@ h1 {
 
 .costume-orbit {
     --u: calc(100cqw / 760);
-    --rx-inner: calc(196 * var(--u));
-    --ry-inner: calc(122 * var(--u));
-    --rx-outer: calc(340 * var(--u));
-    --ry-outer: calc(250 * var(--u));
-    --icon: calc(42 * var(--u));
+    --rx: calc(318 * var(--u));
+    --ry: calc(96 * var(--u));
+    --cy: 66%;
+    --fig: calc(170 * var(--u));
+    --lift: calc(128 * var(--u));
     position: relative;
     width: 100%;
-    aspect-ratio: 760 / 610;
+    aspect-ratio: 760 / 370;
 }
 
-.costume-orbit::before {
+.costume-orbit-floor {
+    position: absolute;
+    top: var(--cy);
+    left: 50%;
+    width: calc(var(--rx) * 2 + 80 * var(--u));
+    height: calc(var(--ry) * 2 + 40 * var(--u));
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0.06) 45%, transparent 70%);
+    box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.18);
+    pointer-events: none;
+}
+
+.costume-orbit-floor::after {
     content: "";
     position: absolute;
-    inset: 10% 20%;
-    border-radius: 50%;
-    background: radial-gradient(ellipse, rgba(212, 175, 55, 0.16) 0%, rgba(212, 175, 55, 0.05) 45%, transparent 70%);
-    pointer-events: none;
-}
-
-.costume-orbit-track {
-    position: absolute;
-    top: 50%;
-    left: 50%;
+    inset: calc(20 * var(--u)) calc(40 * var(--u));
     border-radius: 50%;
     border: 1px dashed rgba(212, 175, 55, 0.22);
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-}
-
-.costume-orbit-track-inner {
-    width: calc(var(--rx-inner) * 2);
-    height: calc(var(--ry-inner) * 2);
-}
-
-.costume-orbit-track-outer {
-    width: calc(var(--rx-outer) * 2);
-    height: calc(var(--ry-outer) * 2);
-    border-style: solid;
-    border-color: rgba(212, 175, 55, 0.12);
 }
 
 @property --costume-orbit-t {
@@ -4083,51 +4045,70 @@ h1 {
     pointer-events: none;
 }
 
-.costume-orbit-ring-inner {
-    --dur: 48s;
-    --rx: var(--rx-inner);
-    --ry: var(--ry-inner);
-}
-
-.costume-orbit-ring-outer {
-    --dur: 80s;
-    --rx: var(--rx-outer);
-    --ry: var(--ry-outer);
-}
-
 .costume-orbit-item {
     --p: calc(var(--a) + var(--costume-orbit-t));
     --bx: calc(cos(var(--p)) * var(--rx));
     --by: calc(sin(var(--p)) * var(--ry));
+    --d: calc((sin(var(--p)) + 1) / 2);
+    --s: calc(0.62 + 0.38 * var(--d));
+    --ty: calc(var(--by) + var(--lift) - 0.55 * var(--fig) * var(--s));
     position: absolute;
-    top: 50%;
+    top: var(--cy);
     left: 50%;
-    transform: translate(-50%, -50%) translate(var(--bx), var(--by));
-    animation: costume-orbit-move var(--dur) linear infinite;
+    z-index: calc(round(var(--d) * 100));
+    transform-origin: 50% 100%;
+    transform: translate(-50%, -100%) translate(var(--bx), var(--by)) scale(var(--s));
+    animation: costume-orbit-move 70s linear infinite;
     pointer-events: auto;
+}
+
+.costume-orbit-item::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: calc(-8 * var(--u));
+    width: calc(90 * var(--u));
+    height: calc(18 * var(--u));
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.35) 45%, transparent 72%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.costume-orbit-item img {
+    display: block;
+    width: auto;
+    height: var(--fig);
+    border-radius: 0;
+    filter: brightness(calc(0.45 + 0.6 * var(--d))) saturate(calc(0.6 + 0.4 * var(--d)));
+    transition: filter 0.25s ease;
+}
+
+.costume-orbit-item:hover {
+    z-index: 200;
+}
+
+.costume-orbit-item:hover img {
+    filter: brightness(1.2) drop-shadow(0 0 calc(10 * var(--u)) rgba(244, 216, 135, 0.85));
 }
 
 .costume-orbit-item::before {
     content: "";
     position: absolute;
-    top: calc(50% - 2px);
+    top: calc(45% - 2px);
     left: 50%;
-    width: calc(hypot(var(--bx), var(--by)) - 64 * var(--u));
-    height: 4px;
+    width: calc((hypot(var(--bx), var(--ty)) - 52 * var(--u)) / var(--s));
+    height: calc(4px / var(--s));
     border-radius: 2px;
     transform-origin: 0 50%;
-    transform: rotate(atan2(calc(var(--by) * -1), calc(var(--bx) * -1)));
+    transform: rotate(atan2(calc(var(--ty) * -1), calc(var(--bx) * -1)));
     background: linear-gradient(90deg, rgba(255, 246, 214, 1) 0%, rgba(244, 216, 135, 0.95) 35%, rgba(212, 175, 55, 0.85) 75%, rgba(255, 236, 180, 1) 100%);
     box-shadow: 0 0 6px rgba(244, 216, 135, 0.9), 0 0 16px rgba(212, 175, 55, 0.7), 0 0 32px rgba(212, 175, 55, 0.35);
     clip-path: inset(0 0 0 100%);
     opacity: 0;
-    z-index: -1;
     pointer-events: none;
     transition: clip-path 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
-}
-
-.costume-orbit-item:hover {
-    z-index: 2;
 }
 
 .costume-orbit-item:hover::before {
@@ -4136,79 +4117,57 @@ h1 {
     animation: costume-orbit-laser 0.12s steps(2) infinite;
 }
 
-.costume-orbit-ring-outer .costume-orbit-item {
-    animation-direction: reverse;
-}
-
-.costume-orbit-item img {
-    display: block;
-    width: calc(var(--icon) * 1.4);
-    height: calc(var(--icon) * 2.2);
-    object-fit: contain;
-    object-position: center bottom;
-    padding: calc(6 * var(--u));
-    box-sizing: content-box;
-    background: linear-gradient(180deg, rgba(30, 25, 18, 0.95), rgba(10, 8, 6, 0.95));
-    border: 1px solid rgba(212, 175, 55, 0.35);
-    border-radius: var(--radius-sm);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.costume-orbit-item img:hover {
-    border-color: var(--gold-bright);
-    box-shadow: 0 0 0 1px rgba(244, 216, 135, 0.6), 0 0 18px rgba(244, 216, 135, 0.75), 0 0 40px rgba(212, 175, 55, 0.45);
-}
-
 .costume-orbit-core {
+    position: absolute;
+    top: var(--cy);
+    left: 50%;
+    z-index: 50;
+    width: calc(176 * var(--u));
+    height: calc(150 * var(--u));
+    margin-top: calc(var(--lift) * -1);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
     transition: filter 0.25s ease;
+    animation: costume-orbit-float 4s ease-in-out infinite;
+}
+
+.costume-orbit-core::before {
+    content: "";
+    position: absolute;
+    inset: -30% -40%;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(212, 175, 55, 0.3) 0%, rgba(212, 175, 55, 0.08) 40%, transparent 70%);
 }
 
 .costume-orbit:has(.costume-orbit-item:hover) .costume-orbit-core {
-    filter: brightness(1.5);
-}
-
-.costume-orbit-core {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: calc(176 * var(--u));
-    height: calc(176 * var(--u));
-    border-radius: 50%;
-    transform: translate(-50%, -50%);
-    background: radial-gradient(circle, rgba(212, 175, 55, 0.22) 0%, rgba(212, 175, 55, 0.08) 40%, transparent 70%);
+    filter: brightness(1.4);
 }
 
 .costume-orbit-core img {
     position: absolute;
-    width: calc(72 * var(--u));
-    height: calc(72 * var(--u));
+    width: calc(86 * var(--u));
+    height: calc(86 * var(--u));
     border-radius: 0;
-    filter: drop-shadow(0 calc(4 * var(--u)) calc(10 * var(--u)) rgba(0, 0, 0, 0.7));
+    filter: drop-shadow(0 calc(6 * var(--u)) calc(10 * var(--u)) rgba(0, 0, 0, 0.75));
 }
 
 .costume-orbit-core-back {
-    top: calc(28 * var(--u));
-    left: calc(30 * var(--u));
+    top: calc(4 * var(--u));
+    left: calc(18 * var(--u));
 }
 
 .costume-orbit-core-front {
-    top: calc(72 * var(--u));
-    left: calc(74 * var(--u));
+    top: calc(52 * var(--u));
+    left: calc(72 * var(--u));
 }
 
 @container (max-width: 620px) {
     .costume-orbit {
-        --u: calc(100cqw / 480);
-        --rx-inner: calc(124 * var(--u));
-        --ry-inner: calc(124 * var(--u));
-        --rx-outer: calc(200 * var(--u));
-        --ry-outer: calc(200 * var(--u));
-        --icon: calc(28 * var(--u));
-        aspect-ratio: 1;
-    }
-    .costume-orbit-item img {
-        padding: calc(5 * var(--u));
+        --u: calc(100cqw / 520);
+        --rx: calc(212 * var(--u));
+        --ry: calc(80 * var(--u));
+        --fig: calc(150 * var(--u));
+        aspect-ratio: 520 / 380;
     }
 }
 
@@ -4218,9 +4177,14 @@ h1 {
     }
 }
 
+@keyframes costume-orbit-float {
+    50% {
+        translate: 0 calc(-8 * var(--u));
+    }
+}
+
 @keyframes costume-orbit-move {
     to {
         --costume-orbit-t: 360deg;
     }
 }
-
