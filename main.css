@@ -4080,6 +4080,7 @@ h1 {
 .costume-orbit-ring {
     position: absolute;
     inset: 0;
+    pointer-events: none;
 }
 
 .costume-orbit-ring-inner {
@@ -4096,11 +4097,43 @@ h1 {
 
 .costume-orbit-item {
     --p: calc(var(--a) + var(--costume-orbit-t));
+    --bx: calc(cos(var(--p)) * var(--rx));
+    --by: calc(sin(var(--p)) * var(--ry));
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%) translate(calc(cos(var(--p)) * var(--rx)), calc(sin(var(--p)) * var(--ry)));
+    transform: translate(-50%, -50%) translate(var(--bx), var(--by));
     animation: costume-orbit-move var(--dur) linear infinite;
+    pointer-events: auto;
+}
+
+.costume-orbit-item::before {
+    content: "";
+    position: absolute;
+    top: calc(50% - 2px);
+    left: 50%;
+    width: calc(hypot(var(--bx), var(--by)) - 64 * var(--u));
+    height: 4px;
+    border-radius: 2px;
+    transform-origin: 0 50%;
+    transform: rotate(atan2(calc(var(--by) * -1), calc(var(--bx) * -1)));
+    background: linear-gradient(90deg, rgba(255, 246, 214, 1) 0%, rgba(244, 216, 135, 0.95) 35%, rgba(212, 175, 55, 0.85) 75%, rgba(255, 236, 180, 1) 100%);
+    box-shadow: 0 0 6px rgba(244, 216, 135, 0.9), 0 0 16px rgba(212, 175, 55, 0.7), 0 0 32px rgba(212, 175, 55, 0.35);
+    clip-path: inset(0 0 0 100%);
+    opacity: 0;
+    z-index: -1;
+    pointer-events: none;
+    transition: clip-path 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+.costume-orbit-item:hover {
+    z-index: 2;
+}
+
+.costume-orbit-item:hover::before {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+    animation: costume-orbit-laser 0.12s steps(2) infinite;
 }
 
 .costume-orbit-ring-outer .costume-orbit-item {
@@ -4109,8 +4142,10 @@ h1 {
 
 .costume-orbit-item img {
     display: block;
-    width: var(--icon);
-    height: calc(var(--icon) * 2);
+    width: calc(var(--icon) * 1.4);
+    height: calc(var(--icon) * 2.2);
+    object-fit: contain;
+    object-position: center bottom;
     padding: calc(6 * var(--u));
     box-sizing: content-box;
     background: linear-gradient(180deg, rgba(30, 25, 18, 0.95), rgba(10, 8, 6, 0.95));
@@ -4120,46 +4155,46 @@ h1 {
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.costume-orbit-item.is-small img {
-    height: var(--icon);
+.costume-orbit-item img:hover {
+    border-color: var(--gold-bright);
+    box-shadow: 0 0 0 1px rgba(244, 216, 135, 0.6), 0 0 18px rgba(244, 216, 135, 0.75), 0 0 40px rgba(212, 175, 55, 0.45);
 }
 
-.costume-orbit-item img:hover {
-    border-color: var(--gold);
-    box-shadow: 0 0 14px rgba(212, 175, 55, 0.45);
+.costume-orbit-core {
+    transition: filter 0.25s ease;
+}
+
+.costume-orbit:has(.costume-orbit-item:hover) .costume-orbit-core {
+    filter: brightness(1.5);
 }
 
 .costume-orbit-core {
     position: absolute;
     top: 50%;
     left: 50%;
-    width: calc(128 * var(--u));
-    height: calc(128 * var(--u));
+    width: calc(176 * var(--u));
+    height: calc(176 * var(--u));
     border-radius: 50%;
     transform: translate(-50%, -50%);
-    background: radial-gradient(circle, rgba(40, 32, 20, 0.98) 0%, rgba(12, 10, 8, 0.98) 70%);
-    border: 1px solid rgba(212, 175, 55, 0.5);
-    box-shadow: 0 0 0 calc(6 * var(--u)) rgba(212, 175, 55, 0.06), 0 0 32px rgba(212, 175, 55, 0.25);
-    animation: costume-orbit-pulse 3.6s ease-in-out infinite;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.22) 0%, rgba(212, 175, 55, 0.08) 40%, transparent 70%);
 }
 
 .costume-orbit-core img {
     position: absolute;
-    width: calc(44 * var(--u));
-    height: calc(44 * var(--u));
+    width: calc(72 * var(--u));
+    height: calc(72 * var(--u));
     border-radius: 0;
+    filter: drop-shadow(0 calc(4 * var(--u)) calc(10 * var(--u)) rgba(0, 0, 0, 0.7));
 }
 
 .costume-orbit-core-back {
-    top: calc(27 * var(--u));
-    left: calc(27 * var(--u));
-    opacity: 0.85;
+    top: calc(28 * var(--u));
+    left: calc(30 * var(--u));
 }
 
 .costume-orbit-core-front {
-    top: calc(56 * var(--u));
-    left: calc(56 * var(--u));
-    filter: drop-shadow(0 0 6px rgba(0, 0, 0, 0.85));
+    top: calc(72 * var(--u));
+    left: calc(74 * var(--u));
 }
 
 @container (max-width: 620px) {
@@ -4169,11 +4204,17 @@ h1 {
         --ry-inner: calc(124 * var(--u));
         --rx-outer: calc(200 * var(--u));
         --ry-outer: calc(200 * var(--u));
-        --icon: calc(32 * var(--u));
+        --icon: calc(28 * var(--u));
         aspect-ratio: 1;
     }
     .costume-orbit-item img {
         padding: calc(5 * var(--u));
+    }
+}
+
+@keyframes costume-orbit-laser {
+    50% {
+        filter: brightness(1.35);
     }
 }
 
@@ -4183,12 +4224,3 @@ h1 {
     }
 }
 
-@keyframes costume-orbit-pulse {
-    0%,
-    100% {
-        box-shadow: 0 0 0 calc(6 * var(--u)) rgba(212, 175, 55, 0.06), 0 0 24px rgba(212, 175, 55, 0.18);
-    }
-    50% {
-        box-shadow: 0 0 0 calc(10 * var(--u)) rgba(212, 175, 55, 0.1), 0 0 44px rgba(212, 175, 55, 0.35);
-    }
-}
