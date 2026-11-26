@@ -883,5 +883,10 @@ translations.cs = {
     "section_qol_ai_title": "Lepší umělá inteligence",
     "section_qol_ai_p1": "Monstra používají hledání cesty (pathfinding), takže se již nezasekávají o zdi, kameny či budovy. Překážky obcházejí a pronásledují vás po skutečném průchozím terénu, ne jen v přímé čáře.",
     "section_qol_ai_p2": "Souboje a dungeony tak působí přirozeněji a férověji a odpadají laciné triky, kdy se hráč schová za překážku, aby monstrum zůstalo stát.",
+    "nav_costume_world": "Kostýmy",
+    "section_costume_world_title": "Kostýmy",
+    "section_costume_world_p1": "Itemshop nabízí spoustu unikátních kostýmů pro vylepšení vzhledu tvé postavy. Kostýmy ale nejsou vázané jen na Itemshop – můžeš je získat i přímo ve hře.",
+    "costume_world_feature_chests": "Truhly: Kostýmy padají z truhel, například Truhla Králů skrývá pouštní kostýmy.",
+    "costume_world_feature_events": "Eventy: Eventy jako Krystaly síly umožňují získat celé kostýmové sety včetně skinů zbraní, účesů a mountů.",
     "loading_text": "Načítání dat..."
 }

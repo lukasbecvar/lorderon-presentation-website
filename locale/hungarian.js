@@ -1,5 +1,10 @@
 var translations = window.translations = window.translations || {}
 translations.hu = {
+    "nav_costume_world": "Öltözékek",
+    "section_costume_world_title": "Öltözékek",
+    "section_costume_world_p1": "Az Itemshop rengeteg egyedi öltözéket kínál, hogy feldobd karaktered megjelenését. Az öltözékek azonban nem csak az Itemshophoz kötődnek – közvetlenül a játékban is megszerezheted őket.",
+    "costume_world_feature_chests": "Ládák: Öltözékek ládákból is eshetnek, például az Észak ládája rejti a sivatagi öltözékeket.",
+    "costume_world_feature_events": "Események: Az olyan események, mint a Hatalom kristályai, teljes öltözékszetteket adnak, beleértve a fegyverskineket, frizurákat és hátasokat is.",
     "loading_text": "Erőforrások betöltése...",
     "nav_group_home": "Első lépések",
     "nav_intro": "Bevezetés",

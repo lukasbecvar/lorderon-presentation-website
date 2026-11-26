@@ -883,5 +883,10 @@ translations.tr = {
     "section_qol_ai_title": "Daha İyi Yapay Zeka",
     "section_qol_ai_p1": "Canavarlar yol bulma (pathfinding) kullanır, bu yüzden artık duvarlara, kayalara veya binalara takılıp kalmazlar. Engellerin etrafından dolaşır ve seni düz bir çizgi yerine gerçekten yürünebilir arazi üzerinden kovalarlar.",
     "section_qol_ai_p2": "Bu sayede savaşlar ve zindanlar daha doğal ve adil hissettirir; canavarı yerinde tutmak için bir engelin arkasına saklanmak gibi ucuz hileler ortadan kalkar.",
+    "nav_costume_world": "Kostümler",
+    "section_costume_world_title": "Kostümler",
+    "section_costume_world_p1": "Nesne Market, karakterinin görünümünü geliştirmek için birçok benzersiz kostüm sunar. Ancak kostümler yalnızca Nesne Market'e bağlı değildir – onları doğrudan oyun içinde de elde edebilirsin.",
+    "costume_world_feature_chests": "Sandıklar: Kostümler sandıklardan çıkabilir, örneğin Kuzey Kutusu çöl kostümlerini barındırır.",
+    "costume_world_feature_events": "Etkinlikler: Güç Kristalleri gibi etkinlikler, silah görünümleri, saç modelleri ve binekler dahil olmak üzere komple kostüm setleri kazanmanı sağlar.",
     "loading_text": "Varlıklar Yükleniyor..."
 }

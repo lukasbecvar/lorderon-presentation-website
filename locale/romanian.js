@@ -883,5 +883,10 @@ translations.ro = {
     "section_qol_ai_title": "Inteligență artificială mai bună",
     "section_qol_ai_p1": "Monștrii folosesc pathfinding, așa că nu se mai blochează în ziduri, stânci sau clădiri. Ocolesc obstacolele și te urmăresc pe terenul real pe care se poate merge, nu în linie dreaptă.",
     "section_qol_ai_p2": "Luptele și dungeon-urile par astfel mai naturale și mai corecte, iar trucurile ieftine, precum ascunderea în spatele unui obstacol pentru ca un monstru să rămână pe loc, dispar.",
+    "nav_costume_world": "Costume",
+    "section_costume_world_title": "Costume",
+    "section_costume_world_p1": "Itemshop-ul oferă o mulțime de costume unice pentru a îmbunătăți aspectul personajului tău. Totuși, costumele nu sunt legate doar de Itemshop – le poți obține și direct în joc.",
+    "costume_world_feature_chests": "Cufere: Costumele pot fi găsite în cufere, de exemplu Cufărul Nordului ascunde costumele deșertului.",
+    "costume_world_feature_events": "Evenimente: Evenimente precum Cristalele Puterii îți permit să obții seturi complete de costume, inclusiv skinuri de arme, coafuri și monturi.",
     "loading_text": "Se încarcă activele..."
 }

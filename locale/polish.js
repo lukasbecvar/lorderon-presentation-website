@@ -883,5 +883,10 @@ translations.pl = {
     "section_qol_ai_title": "Lepsza sztuczna inteligencja",
     "section_qol_ai_p1": "Potwory korzystają z wyszukiwania ścieżek (pathfinding), dzięki czemu nie zacinają się już na murach, skałach ani budynkach. Omijają przeszkody i ścigają cię po rzeczywistym, przejezdnym terenie, a nie po linii prostej.",
     "section_qol_ai_p2": "Walki i dungeony wyglądają dzięki temu naturalniej i uczciwiej, a znikają tanie sztuczki, jak chowanie się za przeszkodą, by potwór stał w miejscu.",
+    "nav_costume_world": "Kostiumy",
+    "section_costume_world_title": "Kostiumy",
+    "section_costume_world_p1": "Itemshop oferuje wiele unikalnych kostiumów, które poprawią wygląd twojej postaci. Kostiumy nie są jednak dostępne tylko w Itemshopie – możesz je zdobyć również bezpośrednio w grze.",
+    "costume_world_feature_chests": "Skrzynie: Kostiumy można znaleźć w skrzyniach, na przykład Skrzynia Północy skrywa pustynne kostiumy.",
+    "costume_world_feature_events": "Eventy: Eventy takie jak Kryształy Mocy pozwalają zdobyć całe zestawy kostiumów, w tym skiny broni, fryzury i wierzchowce.",
     "loading_text": "Ładowanie zasobów..."
 }

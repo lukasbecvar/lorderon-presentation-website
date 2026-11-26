@@ -1,5 +1,10 @@
 var translations = window.translations = window.translations || {}
 translations.fr = {
+    "nav_costume_world": "Costumes",
+    "section_costume_world_title": "Costumes",
+    "section_costume_world_p1": "L'Itemshop propose de nombreux costumes uniques pour améliorer l'apparence de ton personnage. Les costumes ne sont cependant pas réservés à l'Itemshop : tu peux aussi les obtenir directement en jeu.",
+    "costume_world_feature_chests": "Coffres : Les costumes se trouvent dans des coffres, par exemple le Coffre du Nord renferme les costumes du désert.",
+    "costume_world_feature_events": "Événements : Des événements comme les Cristaux de puissance permettent d'obtenir des ensembles de costumes complets, y compris des skins d'armes, des coiffures et des montures.",
     "loading_text": "Chargement des ressources...",
     "nav_group_home": "Pour commencer",
     "nav_intro": "Introduction",

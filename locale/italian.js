@@ -1,5 +1,10 @@
 var translations = window.translations = window.translations || {}
 translations.it = {
+    "nav_costume_world": "Costumi",
+    "section_costume_world_title": "Costumi",
+    "section_costume_world_p1": "L'Itemshop offre tanti costumi unici per migliorare l'aspetto del tuo personaggio. I costumi però non sono legati solo all'Itemshop: puoi ottenerli anche direttamente in gioco.",
+    "costume_world_feature_chests": "Scrigni: I costumi si trovano negli scrigni, ad esempio lo Scrigno del nord nasconde i costumi del deserto.",
+    "costume_world_feature_events": "Eventi: Eventi come i Cristalli del Potere ti permettono di ottenere set di costumi completi, comprese skin delle armi, acconciature e cavalcature.",
     "loading_text": "Caricamento risorse...",
     "nav_group_home": "Per iniziare",
     "nav_intro": "Introduzione",

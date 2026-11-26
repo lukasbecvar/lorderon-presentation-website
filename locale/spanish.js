@@ -1,5 +1,10 @@
 var translations = window.translations = window.translations || {}
 translations.es = {
+    "nav_costume_world": "Disfraces",
+    "section_costume_world_title": "Disfraces",
+    "section_costume_world_p1": "La Itemshop ofrece muchos disfraces únicos para mejorar la apariencia de tu personaje. Sin embargo, los disfraces no están ligados solo a la Itemshop: también puedes conseguirlos directamente en el juego.",
+    "costume_world_feature_chests": "Cofres: Los disfraces se pueden encontrar en cofres, por ejemplo El Cofre de los Reyes esconde los disfraces del desierto.",
+    "costume_world_feature_events": "Eventos: Eventos como los Cristales de Poder te permiten conseguir sets de disfraces completos, incluidos skins de armas, peinados y monturas.",
     "loading_text": "Cargando recursos...",
     "nav_group_home": "Primeros pasos",
     "nav_intro": "Introducción",

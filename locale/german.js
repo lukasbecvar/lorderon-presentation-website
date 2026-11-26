@@ -883,5 +883,10 @@ translations.de = {
     "section_qol_ai_title": "Bessere künstliche Intelligenz",
     "section_qol_ai_p1": "Monster nutzen Wegfindung (Pathfinding), sodass sie nicht mehr an Mauern, Felsen oder Gebäuden hängen bleiben. Sie umgehen Hindernisse und verfolgen dich über das tatsächlich begehbare Gelände statt in gerader Linie.",
     "section_qol_ai_p2": "Dadurch wirken Kämpfe und Dungeons natürlicher und fairer, und billige Tricks wie das Verstecken hinter einem Hindernis, damit ein Monster stehen bleibt, entfallen.",
+    "nav_costume_world": "Kostüme",
+    "section_costume_world_title": "Kostüme",
+    "section_costume_world_p1": "Der Itemshop bietet viele einzigartige Kostüme, um das Aussehen deines Charakters aufzuwerten. Kostüme sind aber nicht nur an den Itemshop gebunden – du kannst sie auch direkt im Spiel erhalten.",
+    "costume_world_feature_chests": "Truhen: Kostüme findest du in Truhen, zum Beispiel enthält die Truhe des Nordens die Wüstenkostüme.",
+    "costume_world_feature_events": "Events: Events wie die Kristalle der Macht ermöglichen es, komplette Kostümsets zu verdienen, inklusive Waffenskins, Frisuren und Reittieren.",
     "loading_text": "Lade Assets..."
 }
